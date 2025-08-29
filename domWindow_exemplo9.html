@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo 9</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" media="screen" href="main.css">
+    <script src="main.js"></script>
+</head>
+
+<body>
+    <p>Clique no botão paa exibir a largura e a altura internas da janela:</p>
+
+    <button onclick="myFunction()">Tente</button>
+    <p id="demo"></p>
+    <script>
+        function myFunction() {
+            document.getElementById('demo').innerHTML = 'Largura interna da janela: ' + window.innerWidth
+                + "<br>Altura interna da janela: " + window.innerHeight;
+        }
+    </script>
+</body>
+
+</html>

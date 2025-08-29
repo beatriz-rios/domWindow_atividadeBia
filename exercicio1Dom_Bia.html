@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicando o DOM</title>
+    <style>
+        body {
+            padding: 25px;
+            background-color: white;
+            color: rgb(0, 0, 0);
+            font-size: 24px;
+            font-family: Arial;
+            text-align: center;
+
+        }
+
+        .dark-mode {
+            background-color: rgb(150, 22, 22);
+            color: white;
+        }
+
+        .light-mode {
+            background-color: rgb(31, 165, 24);
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <p id="meuParagrafo">Bem vindo á HOGWARTS!</p>
+    <button id="meuBotao" onclick="mudarTexto()">Vinguardio Leviosa</button><br><br>
+    <hr>
+
+    <input type="text" name="meuInput"><br>
+    <button id="magia" onclick="magic()">Fazer mágica🪄</button>
+    <p id="resultado"></p> <br><br>
+    <hr>
+    <button id="meuBotao" onclick="grifi()">Taça das casas</button><br><br>
+    <hr>
+    <button id="meuBotao" onclick="adicionarTexto()">A câmara secreta foi aberta!</button><br><br>
+    <hr>
+    <h3 id="Modetext">Clique na sua casa favorita</h3>
+    <button onclick="grifinory()">Grifinória</button>
+    <button onclick="systerin()">Sonserina</button>
+    <script>
+        function mudarTexto() {
+            var p = document.getElementById("meuParagrafo");
+
+            p.textContent = "Babuinos Bobocas Balbulciando em Bando!";
+        }
+
+
+        function magic() {
+
+            var input = document.getElementsByName("meuInput")[0];
+            var resultado = document.getElementById("resultado");
+
+            resultado.textContent = "AbraCadabra: " + input.value;
+        }
+
+
+        function grifi() {
+
+            var p = document.createElement("p");
+
+
+            p.textContent = "10 PONTOS PARA GRIFINÓRIA";
+
+            document.body.appendChild(p);
+        }
+        function adicionarTexto() {
+            var text = document.createTextNode("INIMIGOS DO HERDEIRO CUIDADO!");
+            document.body.appendChild(text);
+        }
+
+        function grifinory() {
+            var element = document.body;
+            var content = document.getElementById('Modetext');
+            element.className = 'dark-mode';
+            content.innerText = "Você escolheu a grifinória";
+        }
+
+        function systerin() {
+            var element = document.body;
+            var content = document.getElementById("Modetext");
+            element.className = "light-mode";
+            content.innerText = "Você escolheu a sonserina";
+        }
+    </script>
+
+</body>
+
+</html>

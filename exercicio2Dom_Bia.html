@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Table </title>
+
+    <style>
+        .palmeiras {
+            background: rgb(7, 187, 37);
+
+        }
+
+        .listra {
+            border: 3px solid gray;
+        }
+    </style>
+</head>
+
+<body>
+    <script>
+        window.onload = function () {
+            var verdes = document.querySelectorAll(".listra tbody tr");
+            for (var i = 0; i < verdes.length; i += 2)
+                verdes[i].className = "palmeiras";
+
+        };
+    </script>
+    <table class="listra">
+        <thead>
+            <tr>
+                <th>NOME</th>
+                <th>NOTA</th>
+                <th>FALTA</th>
+                <th>SITUAÇÃO</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>CARLOS</td>
+                <td>10.00</td>
+                <td>2</td>
+                <td>Aprovado</td>
+            </tr>
+            <tr>
+                <td>Juliana</td>
+                <td>7.00</td>
+                <td>0</td>
+                <td>Aprovado</td>
+            </tr>
+            <tr>
+                <td>Marcos</td>
+                <td>5.00</td>
+                <td>4</td>
+                <td>Exame</td>
+            </tr>
+            <tr>
+                <td>Nadir</td>
+                <td>4.00</td>
+                <td>8</td>
+                <td>Reprovado</td>
+            </tr>
+            <tr>
+                <td>Benedito</td>
+                <td>2.50</td>
+                <td>10</td>
+                <td>Reprovado</td>
+            </tr>
+            <tr>
+                <td>Maurício</td>
+                <td>8.50</td>
+                <td>0</td>
+                <td>Aprovado</td>
+            </tr>
+            <tr>
+                <td>Túlio</td>
+                <td>3.00</td>
+                <td>6</td>
+                <td>Reprovado</td>
+            </tr>
+            <tr>
+                <td>Odair</td>
+                <td>6.50</td>
+                <td>4</td>
+                <td>Exame</td>
+            </tr>
+            <tr>
+                <td>Yan</td>
+                <td>7.50</td>
+                <td>0</td>
+                <td>Aprovado</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html>
